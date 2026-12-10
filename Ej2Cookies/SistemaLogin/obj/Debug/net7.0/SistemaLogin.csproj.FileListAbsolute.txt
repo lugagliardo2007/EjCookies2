@@ -1,0 +1,7 @@
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.csproj.AssemblyReference.cache
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.AssemblyInfoInputs.cache
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.AssemblyInfo.cs
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PC-1\Ej2Cookies\SistemaLogin\obj\Debug\net7.0\SistemaLogin.MvcApplicationPartsAssemblyInfo.cache
